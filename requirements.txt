@@ -4,7 +4,7 @@ beautifulsoup4==4.11.2
 tgbot-ping==1.0.7
 redis==4.5.1
 apscheduler==3.10.1
-pymongo==4.3.3
+pymongo==4.16.0
 tornado==6.2
 captcha==0.4
 passlib==1.7.4
